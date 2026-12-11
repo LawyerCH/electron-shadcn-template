@@ -4,7 +4,7 @@ Electron in all its glory. Everything you will need to develop your beautiful de
 
 > **来源**：本项目基于 [LuanRoger/electron-shadcn](https://github.com/LuanRoger/electron-shadcn)（MIT）二次开发，原项目版权归 Luan Roger 所有，完整许可文本见 [LICENSE](./LICENSE)。
 
-![Demo GIF](https://github.com/lawyerch/electron-shadcn/blob/main/images/demo.png)
+![Demo GIF](https://github.com/LawyerCH/electron-shadcn-template/blob/main/images/demo.png)
 
 ## Libs and tools
 
